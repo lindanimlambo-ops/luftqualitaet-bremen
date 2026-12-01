@@ -1,0 +1,21 @@
+# Datenbank und heruntergeladene Daten (werden von etl.py neu erzeugt)
+*.db
+data/
+
+# Zugangsdaten und lokale Einstellungen
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Betriebssystem und Editor
+.DS_Store
+Thumbs.db
+.vscode/
